@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+
+# Environment variables
+.env
+
+# Build folders
+build/
+dist/
+
+# React
+node_modules/
+build/
+
+# MongoDB (local data files if any)
+*.db
+
+# OS files
+.DS_Store
+
+# VS Code
+.vscode/
